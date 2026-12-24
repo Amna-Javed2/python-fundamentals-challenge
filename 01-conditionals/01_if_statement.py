@@ -1,17 +1,3 @@
-# 01 Return "Positive" if a number is greater than zero. Otherwise, return an empty string.
-# 02 Return "Negative" if a number is less than zero. Otherwise, return an empty string.
-# 03 Return "Eligible" if a person's age is 18 or above. Otherwise, return an empty string.
-# 04 Return "Divisible" if a number is divisible by 5. Otherwise, return an empty string.
-# 05 Convert a negative number into a positive number without using abs(). Keep other numbers unchanged.
-# 06 Apply a 10% discount if the purchase amount is greater than ₹1,000. Return the final amount.
-# 07 Given two numbers, replace the first number with the second if the second is greater. Return the updated first number.
-# 08 Add 5 grace marks if a student's marks are below 35. Return the updated marks.
-# 09 Add ₹50 to the order amount if it is below ₹500. Return the total amount.
-# 10 Change the vehicle speed to 80 if it exceeds 80. Otherwise, keep it unchanged.
-
-
-
-
 # Q1: Check Positive Number
 def check_positive(n):
     if n > 0:
