@@ -52,6 +52,7 @@ def is_divisible_by_5(n):
         return "Divisible"
     return ""
 
+# Test all 6 cases
 print(repr(is_divisible_by_5(10)))
 print(repr(is_divisible_by_5(7)))
 print(repr(is_divisible_by_5(0)))
@@ -68,6 +69,7 @@ def to_positive(n):
         return n * -1  # both ways are correct, -n  or  n * -1 
     return n
 
+# Test all 6 cases
 print(repr(to_positive(-8)))
 print(repr(to_positive(6)))
 print(repr(to_positive(0)))
@@ -84,6 +86,7 @@ def apply_discount(amount):
         return amount - (amount * 0.10)   # another way,  amount * 0.9
     return amount
 
+# Test all 6 cases
 print(repr(apply_discount(1500)))
 print(repr(apply_discount(1000)))
 print(repr(apply_discount(800)))
@@ -99,7 +102,7 @@ def find_max(a, b):
         a = b
     return a
 
-
+# Test all 6 cases
 print(find_max(3,8))
 print(find_max(9,4))
 print(find_max(5,5))
@@ -114,6 +117,7 @@ def grace_marks(marks):
         marks += 5
     return marks
 
+# Test all 6 cases
 print(grace_marks(30))
 print(grace_marks(34))
 print(grace_marks(35))
@@ -128,6 +132,7 @@ def apply_charge(amount):
         amount += 50
     return amount
 
+# Test all 6 cases
 print(apply_charge(200))
 print(apply_charge(499))
 print(apply_charge(500))
@@ -142,7 +147,7 @@ def limit_speed(speed):
         speed = 80
     return speed
 
-
+# Test all 6 cases
 print(limit_speed(100))
 print(limit_speed(80))
 print(limit_speed(60))
